@@ -1,0 +1,1 @@
+Copyright (c) Senticom 2021
